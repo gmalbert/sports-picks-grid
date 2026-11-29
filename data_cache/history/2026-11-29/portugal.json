@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "sport": "Portugal",
+    "generated_at": "2026-11-28T16:15:37.023422+00:00",
+    "model_version": "core-1.4.3",
+    "season": "2026",
+    "tier_definition": "edge-v1",
+    "status": "ok",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "25bfe2c05ee5fb1c05f1738a05149b5856df06b1",
+    "source_repo": "portugal-soccer",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/portugal-soccer/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-11-28",
+      "game_time": "18:00",
+      "game": "Alverca @ Academico Viseu",
+      "home_team": "Academico Viseu",
+      "away_team": "Alverca",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.4857,
+      "edge": 0.1262,
+      "market_probability": 0.3595,
+      "expected_value": 0.2579,
+      "tier": "Elite",
+      "odds": 159,
+      "line": null,
+      "league": "Primeira Liga"
+    },
+    {
+      "game_date": "2026-11-30",
+      "game_time": "20:15",
+      "game": "Famalicao @ Benfica",
+      "home_team": "Benfica",
+      "away_team": "Famalicao",
+      "bet_type": "Match Result",
+      "pick": "Draw",
+      "confidence": 0.2651,
+      "edge": 0.1337,
+      "market_probability": 0.1315,
+      "expected_value": 0.8772,
+      "tier": "Elite",
+      "odds": 608,
+      "line": null,
+      "league": "Primeira Liga"
+    },
+    {
+      "game_date": "2026-11-30",
+      "game_time": "20:15",
+      "game": "Famalicao @ Benfica",
+      "home_team": "Benfica",
+      "away_team": "Famalicao",
+      "bet_type": "Match Result",
+      "pick": "Away Win",
+      "confidence": 0.2519,
+      "edge": 0.1789,
+      "market_probability": 0.073,
+      "expected_value": 2.2115,
+      "tier": "Elite",
+      "odds": 1175,
+      "line": null,
+      "league": "Primeira Liga"
+    }
+  ]
+}

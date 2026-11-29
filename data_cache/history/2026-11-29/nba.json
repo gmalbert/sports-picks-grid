@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "sport": "NBA",
+    "generated_at": "2026-11-28T17:56:06.316235+00:00",
+    "model_version": "1.0.0",
+    "season": "2026-27",
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "1ac05fbde6b75d85785046b5e5ab10787ae76746",
+    "source_repo": "nba-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-11-28",
+      "game_time": null,
+      "game": "Orlando Magic @ Washington Wizards",
+      "home_team": "Washington Wizards",
+      "away_team": "Orlando Magic",
+      "bet_type": "Moneyline",
+      "pick": "Orlando Magic",
+      "confidence": 0.7,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-11-28",
+      "game_time": null,
+      "game": "Indiana Pacers @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Indiana Pacers",
+      "bet_type": "Moneyline",
+      "pick": "Chicago Bulls",
+      "confidence": 0.596,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-11-28",
+      "game_time": null,
+      "game": "Oklahoma City Thunder @ Milwaukee Bucks",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Oklahoma City Thunder",
+      "bet_type": "Moneyline",
+      "pick": "Oklahoma City Thunder",
+      "confidence": 0.8009999999999999,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    }
+  ]
+}
