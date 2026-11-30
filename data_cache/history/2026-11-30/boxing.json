@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "sport": "Boxing",
+    "generated_at": "2026-11-29T16:44:17.314239+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "4d04d07659ca9a61bcedcc80dbcfe1c461c7bbc8",
+    "source_repo": "boxing",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/boxing/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-12-04",
+      "game": "Max McIntyre vs Francis Waitai",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Francis Waitai",
+      "confidence": 0.5,
+      "edge": 0.3529,
+      "odds": 580,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-04",
+      "game": "Jack Massey vs Andrew Tabiti",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Jack Massey",
+      "confidence": 0.5324,
+      "edge": 0.0799,
+      "odds": 121,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-04",
+      "game": "Zak Chelli vs Jesse Hart",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Jesse Hart",
+      "confidence": 0.5,
+      "edge": 0.0391,
+      "odds": 117,
+      "tier": "Strong",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-05",
+      "game": "Conah Walker vs Alexis Rocha",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Conah Walker",
+      "confidence": 0.5,
+      "edge": 0.1587,
+      "odds": 193,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-06",
+      "game": "Nikita Tszyu vs Roberto Valenzuela Jr",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Roberto Valenzuela Jr",
+      "confidence": 0.5,
+      "edge": 0.3,
+      "odds": 400,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-06",
+      "game": "Emiliano Vargas vs Omar Juarez",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Omar Juarez",
+      "confidence": 0.5793,
+      "edge": 0.418,
+      "odds": 520,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-06",
+      "game": "Vergil Ortiz Jr vs Brian Mendoza",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Brian Mendoza",
+      "confidence": 0.877,
+      "edge": 0.7577,
+      "odds": 738,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-11",
+      "game": "Deontay Wilder vs Martin Bakole",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Martin Bakole",
+      "confidence": 0.9748,
+      "edge": 0.2923,
+      "odds": -215,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-12",
+      "game": "Tyson Fury vs Anthony Joshua",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Tyson Fury",
+      "confidence": 0.8417,
+      "edge": 0.1865,
+      "odds": -190,
+      "tier": "Elite",
+      "notes": ""
+    },
+    {
+      "game_date": "2026-12-13",
+      "game": "Erislandy Lara vs Tim Tszyu",
+      "game_time": "",
+      "bet_type": "moneyline",
+      "pick": "Erislandy Lara",
+      "confidence": 0.9856,
+      "edge": 0.4203,
+      "odds": -130,
+      "tier": "Elite",
+      "notes": ""
+    }
+  ]
+}
