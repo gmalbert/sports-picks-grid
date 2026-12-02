@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "sport": "Esports",
+    "generated_at": "2026-12-02T11:13:40.030367+00:00",
+    "total_bets": 1,
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "source_quote_at": "2026-12-02T00:00:44.617305+00:00",
+    "excluded": {
+      "unlinked_or_ambiguous": 2288,
+      "no_positive_net_edge": 5,
+      "insufficient_model_history": 6
+    },
+    "notes": "One YES pick per verified fixture; edge and equivalent odds include $0.02 contract cost allowance.",
+    "dashboard_lookahead_days": 7,
+    "source_commit": "",
+    "source_repo": "esports",
+    "source_url": "https://api.sidequestbets.com/api/grid-picks"
+  },
+  "bets": [
+    {
+      "sport": "Esports",
+      "league": "VALORANT",
+      "game": "Eternal Fire vs Pcific Esports",
+      "home_team": "Eternal Fire",
+      "away_team": "Pcific Esports",
+      "game_date": "2026-12-02",
+      "game_time": "2026-12-02T14:30:00+00:00",
+      "bet_type": "Match Winner",
+      "pick": "Pcific Esports YES",
+      "confidence": 0.268,
+      "edge": 0.028,
+      "tier": "Good",
+      "odds": 316.67,
+      "model": "history-elo-v3-decay-365",
+      "generated_at": "2026-12-02T11:13:40.030367+00:00",
+      "source_match_id": "1834583",
+      "market_ticker": "KXVALORANTGAME-26DEC020930PCFICEF-PCFIC",
+      "quote_captured_at": "2026-12-02T00:00:44.617305+00:00",
+      "forecast_captured_at": "2026-12-02T00:00:14.028856+00:00",
+      "quote_observed_at": "2026-12-02T00:00:43.580512+00:00",
+      "market_url": "https://kalshi.com/markets/KXVALORANTGAME-26DEC020930PCFICEF-PCFIC",
+      "yes_ask": 0.22,
+      "fee_allowance": 0.02,
+      "effective_contract_cost": 0.24,
+      "notes": "Kalshi YES at saved ask + $0.02 fee allowance per $1 contract; odds are cost-equivalent, not a sportsbook quote. Teams use display order, not venue home/away. Recheck price before betting."
+    }
+  ]
+}

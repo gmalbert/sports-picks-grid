@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Belgium",
-    "generated_at": "2026-11-30T20:25:42.740737+00:00",
+    "generated_at": "2026-12-02T04:45:39.347283+00:00",
     "model_version": "core-1.4.3",
     "season": "2026",
     "notes": "No odds artifact; best bets require market prices",
@@ -9,7 +9,7 @@
     "status": "pipeline_pending",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "d2475e6f9ae5b599a4baa5f2ec4b78cefa381b27",
+    "source_commit": "5318f7641a552503d9690e8bb8fd3078b1c75c0e",
     "source_repo": "belgium-soccer",
     "source_url": "https://raw.githubusercontent.com/gmalbert/belgium-soccer/main/data_files/best_bets_today.json"
   },
