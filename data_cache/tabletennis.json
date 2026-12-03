@@ -1,14 +1,14 @@
 {
   "meta": {
     "sport": "TableTennis",
-    "generated_at": "2026-12-01T23:28:44.303355+00:00",
+    "generated_at": "2026-12-03T04:36:38.956784+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "9478afeb711fdbed7b10ed291a34faebc1427c79",
+    "source_commit": "9d7b2e2faaf422e165d523b77f6e2b9cd8579784",
     "source_repo": "table-tennis",
     "source_url": "https://raw.githubusercontent.com/gmalbert/table-tennis/main/data_files/best_bets_today.json"
   },

@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "sport": "NBA",
+    "generated_at": "2026-12-03T12:12:48.604175+00:00",
+    "model_version": "1.0.0",
+    "season": "2026-27",
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "95be205a2879cc6dd6473ca64d021f929ef22bd0",
+    "source_repo": "nba-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-12-03",
+      "game_time": null,
+      "game": "Washington Wizards @ Miami Heat",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "bet_type": "Moneyline",
+      "pick": "Miami Heat",
+      "confidence": 0.89,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-03",
+      "game_time": null,
+      "game": "Cleveland Cavaliers @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "bet_type": "Moneyline",
+      "pick": "Cleveland Cavaliers",
+      "confidence": 0.524,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-03",
+      "game_time": null,
+      "game": "Utah Jazz @ Portland Trail Blazers",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "bet_type": "Moneyline",
+      "pick": "Portland Trail Blazers",
+      "confidence": 0.812,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    }
+  ]
+}
