@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "sport": "Darts",
+    "generated_at": "2026-12-04T03:57:29.698517+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "no_picks",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "source_commit": "ac3dc62a2d100a0ee5df134ad69abf123475aef9",
+    "total_bets": 0,
+    "dashboard_lookahead_days": 7,
+    "source_repo": "darts",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/darts/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}
