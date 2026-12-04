@@ -6,7 +6,7 @@
     "season": "2026",
     "tier_definition": "edge-v1",
     "normalized_tier_count": 2,
-    "status": "ok",
+    "status": "stale",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
     "source_commit": "e29df8e1c3371983f5a77ab7ed5caaf5aa423df3",
