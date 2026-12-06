@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "sport": "NBA",
+    "generated_at": "2026-12-05T18:35:19.499481+00:00",
+    "model_version": "1.0.0",
+    "season": "2026-27",
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "f3374771dd6aa257b7642627a5e87687c8a21e6a",
+    "source_repo": "nba-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-12-05",
+      "game_time": null,
+      "game": "Boston Celtics @ Detroit Pistons",
+      "home_team": "Detroit Pistons",
+      "away_team": "Boston Celtics",
+      "bet_type": "Moneyline",
+      "pick": "Detroit Pistons",
+      "confidence": 0.643,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-05",
+      "game_time": null,
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Memphis Grizzlies",
+      "bet_type": "Moneyline",
+      "pick": "Portland Trail Blazers",
+      "confidence": 0.699,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    }
+  ]
+}
