@@ -1,13 +1,13 @@
 {
   "meta": {
     "sport": "Darts",
-    "generated_at": "2026-12-07T20:35:31.500940+00:00",
+    "generated_at": "2026-12-08T19:22:50.097547+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "47658cdeec9e575ee64bdf98323016b4d7ff1f48",
     "total_bets": 0,
     "dashboard_lookahead_days": 7,
     "source_repo": "darts",
