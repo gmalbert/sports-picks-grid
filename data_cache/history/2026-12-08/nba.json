@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "sport": "NBA",
+    "generated_at": "2026-12-07T23:31:28.972634+00:00",
+    "model_version": "1.0.0",
+    "season": "2026-27",
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "911e670168c07ba0e663786da2287515567d3d60",
+    "source_repo": "nba-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-12-07",
+      "game_time": null,
+      "game": "Miami Heat @ Indiana Pacers",
+      "home_team": "Indiana Pacers",
+      "away_team": "Miami Heat",
+      "bet_type": "Moneyline",
+      "pick": "Miami Heat",
+      "confidence": 0.72,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-07",
+      "game_time": null,
+      "game": "Charlotte Hornets @ Toronto Raptors",
+      "home_team": "Toronto Raptors",
+      "away_team": "Charlotte Hornets",
+      "bet_type": "Moneyline",
+      "pick": "Toronto Raptors",
+      "confidence": 0.665,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    },
+    {
+      "game_date": "2026-12-07",
+      "game_time": null,
+      "game": "Brooklyn Nets @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Brooklyn Nets",
+      "bet_type": "Moneyline",
+      "pick": "Chicago Bulls",
+      "confidence": 0.853,
+      "edge": null,
+      "tier": "Standard",
+      "odds": null,
+      "line": null,
+      "notes": null
+    }
+  ]
+}

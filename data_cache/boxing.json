@@ -1,19 +1,19 @@
 {
   "meta": {
     "sport": "Boxing",
-    "generated_at": "2026-12-07T11:16:16.410216+00:00",
+    "generated_at": "2026-12-07T21:25:37.878590+00:00",
     "model_version": null,
     "season": "2026",
     "status": "release_hold",
     "lookahead_days": 14,
     "notes": "Public picks are paused until a model passes point-in-time validation.",
     "audit": {
-      "no_validated_model": 5,
-      "missing_prior_results": 27
+      "no_validated_model": 7,
+      "missing_prior_results": 26
     },
     "tier_definition": "edge-v1",
     "dashboard_lookahead_days": 7,
-    "source_commit": "e30bf75204a2ad996574008d19477cc1e4f578c1",
+    "source_commit": "47721e3cfe9bb0235fb66bbc4ecfc6ddb141ead1",
     "source_repo": "boxing",
     "source_url": "https://raw.githubusercontent.com/gmalbert/boxing/main/data_files/best_bets_today.json"
   },
