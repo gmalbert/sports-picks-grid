@@ -1,14 +1,14 @@
 {
   "meta": {
     "sport": "Cricket",
-    "generated_at": "2026-12-08T17:56:15.824474+00:00",
+    "generated_at": "2026-12-09T20:18:24.368718+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "7998fa292cc9f2036eea7d4b702969fc4e715fb6",
+    "source_commit": "9c9ee504e1745c0bf6c0bcc098597b3fa30c910e",
     "source_repo": "cricket",
     "source_url": "https://raw.githubusercontent.com/gmalbert/cricket/main/data_files/best_bets_today.json"
   },

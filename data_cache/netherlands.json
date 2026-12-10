@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Netherlands",
-    "generated_at": "2026-12-08T19:39:30.120987+00:00",
+    "generated_at": "2026-12-09T22:36:58.132427+00:00",
     "model_version": "core-1.4.3",
     "season": "2026",
     "notes": "No odds artifact; best bets require market prices",
@@ -9,7 +9,7 @@
     "status": "pipeline_pending",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "66d82bfa220f97cf01edf82c4264b55ab0fef9d2",
+    "source_commit": "09a37f6b4bdd1a39e1885e072e340ad5a9bb601d",
     "source_repo": "netherlands-soccer",
     "source_url": "https://raw.githubusercontent.com/gmalbert/netherlands-soccer/main/data_files/best_bets_today.json"
   },

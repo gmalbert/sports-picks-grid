@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "Rugby",
-    "generated_at": "2026-12-08T14:02:00.157385+00:00",
+    "generated_at": "2026-12-09T15:58:01.406377+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "notes": "No scheduled rugby matches for 2026-12-08",
+    "notes": "No scheduled rugby matches for 2026-12-09",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "eceb936b7f312c5fa86b348123d17e74231f8df0",
+    "source_commit": "17e15fa2e2ab2bafd1b4c8c576e966eff6a8a416",
     "source_repo": "rugby",
     "source_url": "https://raw.githubusercontent.com/gmalbert/rugby/main/data_files/best_bets_today.json"
   },
