@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "sport": "MLB",
+    "generated_at": "2026-12-11T05:17:43.918161+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "off_season",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 0,
+    "source_commit": "c1a1d2103fd7aded5d4cc1ab0c391b6069e7dfe3",
+    "total_bets": 0,
+    "notes": "MLB off-season",
+    "target_date": "2026-12-11",
+    "picks_count": 0,
+    "dashboard_lookahead_days": 7,
+    "source_repo": "baseball-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/baseball-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}
