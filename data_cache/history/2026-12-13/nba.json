@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "sport": "NBA",
+    "generated_at": "2026-12-13T01:43:01.576797+00:00",
+    "model_version": "1.0.0",
+    "season": "2026-27",
+    "status": "no_picks",
+    "tier_definition": "edge-v1",
+    "research_forecast_count": 3,
+    "withheld_event_count": 5,
+    "notes": "No qualifying priced NBA picks for 2026-12-12; 3 unpriced or unverified forecasts retained as research-only; 5 started or non-scheduled events withheld",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "a2b91ce6a91e701060e563dd728385f7ba6cca7e",
+    "source_repo": "nba-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}

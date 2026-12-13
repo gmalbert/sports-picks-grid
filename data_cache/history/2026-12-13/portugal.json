@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "sport": "Portugal",
+    "generated_at": "2026-12-12T23:11:47.353340+00:00",
+    "model_version": "core-1.4.3",
+    "season": "2026",
+    "tier_definition": "edge-v1",
+    "normalized_tier_count": 2,
+    "status": "ok",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "7814e85fa331e0ad8a985aa7dd9a57b359682e4e",
+    "source_repo": "portugal-soccer",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/portugal-soccer/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-12-13",
+      "game_time": "15:30",
+      "game": "Famalicao @ Moreirense",
+      "home_team": "Moreirense",
+      "away_team": "Famalicao",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.4762,
+      "edge": 0.1823,
+      "market_probability": 0.2938,
+      "expected_value": 0.5095,
+      "tier": "Elite",
+      "odds": 217,
+      "line": null,
+      "league": "Primeira Liga"
+    },
+    {
+      "game_date": "2026-12-13",
+      "game_time": "18:00",
+      "game": "Alverca @ Guimaraes",
+      "home_team": "Guimaraes",
+      "away_team": "Alverca",
+      "bet_type": "Match Result",
+      "pick": "Away Win",
+      "confidence": 0.3025,
+      "edge": 0.057,
+      "market_probability": 0.2455,
+      "expected_value": 0.1495,
+      "tier": "Strong",
+      "odds": 280,
+      "line": null,
+      "league": "Primeira Liga",
+      "source_tier": "Elite"
+    },
+    {
+      "game_date": "2026-12-19",
+      "game_time": "18:00",
+      "game": "Gil Vicente @ Alverca",
+      "home_team": "Alverca",
+      "away_team": "Gil Vicente",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.4501,
+      "edge": 0.0717,
+      "market_probability": 0.3784,
+      "expected_value": 0.0892,
+      "tier": "Elite",
+      "odds": 142,
+      "line": null,
+      "league": "Primeira Liga",
+      "source_tier": "Strong"
+    }
+  ]
+}

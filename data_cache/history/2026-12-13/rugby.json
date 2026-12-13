@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "sport": "Rugby",
+    "generated_at": "2026-12-12T17:47:39.577313+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "notes": "No Rugby value edges for 2026-12-12",
+    "status": "no_picks",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "aac73456d5f5e999c85387da3c01d028dc95e865",
+    "source_repo": "rugby",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/rugby/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}

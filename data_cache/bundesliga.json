@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Bundesliga",
-    "generated_at": "2026-12-12T00:15:23.580219+00:00",
+    "generated_at": "2026-12-12T22:58:16.640499+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "notes": "No qualifying Bundesliga picks for 2026-12-12",
@@ -9,7 +9,7 @@
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "a6f247b270552f13bf786671764cda0f9044435b",
+    "source_commit": "f60d0f6fe3963f9d42f0047bc87f4c9d6cd73ce0",
     "source_repo": "bundesliga",
     "source_url": "https://raw.githubusercontent.com/gmalbert/bundesliga/main/data_files/best_bets_today.json"
   },

@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "EPL",
-    "generated_at": "2026-12-12T00:24:54.599515+00:00",
+    "generated_at": "2026-12-12T23:04:29.146406+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "notes": "No predictions_log.csv — run automation/generate_predictions.py first",
@@ -9,7 +9,7 @@
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "b0fc023cbd46e9ad3eff9239d9e645bbfa958946",
+    "source_commit": "60db5924bfb5eb2cffe99517d88777f4e1b0ec59",
     "source_repo": "premier-league",
     "source_url": "https://raw.githubusercontent.com/gmalbert/premier-league/main/data_files/best_bets_today.json"
   },
