@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "sport": "Portugal",
+    "generated_at": "2026-12-13T22:56:26.098174+00:00",
+    "model_version": "core-1.4.3",
+    "season": "2026",
+    "tier_definition": "edge-v1",
+    "status": "ok",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "e7bde63f80f4bc6352bed5e57f9159777908db26",
+    "source_repo": "portugal-soccer",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/portugal-soccer/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "game_date": "2026-12-19",
+      "game_time": "18:00",
+      "game": "Gil Vicente @ Alverca",
+      "home_team": "Alverca",
+      "away_team": "Gil Vicente",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.4501,
+      "edge": 0.0968,
+      "market_probability": 0.3533,
+      "expected_value": 0.1747,
+      "tier": "Elite",
+      "odds": 161,
+      "line": null,
+      "league": "Primeira Liga"
+    },
+    {
+      "game_date": "2026-12-19",
+      "game_time": "20:30",
+      "game": "Casa Pia @ Arouca",
+      "home_team": "Arouca",
+      "away_team": "Casa Pia",
+      "bet_type": "Match Result",
+      "pick": "Away Win",
+      "confidence": 0.2478,
+      "edge": 0.0436,
+      "market_probability": 0.2041,
+      "expected_value": 0.12,
+      "tier": "Strong",
+      "odds": 352,
+      "line": null,
+      "league": "Primeira Liga"
+    },
+    {
+      "game_date": "2026-12-20",
+      "game_time": "15:30",
+      "game": "Moreirense @ Nacional",
+      "home_team": "Nacional",
+      "away_team": "Moreirense",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.4817,
+      "edge": 0.0906,
+      "market_probability": 0.3911,
+      "expected_value": 0.1319,
+      "tier": "Elite",
+      "odds": 135,
+      "line": null,
+      "league": "Primeira Liga"
+    }
+  ]
+}
