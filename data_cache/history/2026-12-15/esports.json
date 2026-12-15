@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "sport": "Esports",
+    "generated_at": "2026-12-15T10:16:31.733627+00:00",
+    "total_bets": 1,
+    "status": "ok",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "source_quote_at": "2026-12-15T00:00:41.625915+00:00",
+    "excluded": {
+      "no_positive_net_edge": 5,
+      "insufficient_model_history": 20,
+      "unlinked_or_ambiguous": 2449,
+      "not_upcoming_verified_fixture": 2
+    },
+    "notes": "One YES pick per verified fixture; edge and equivalent odds include $0.02 contract cost allowance.",
+    "dashboard_lookahead_days": 7,
+    "source_commit": "",
+    "source_repo": "esports",
+    "source_url": "https://api.sidequestbets.com/api/grid-picks"
+  },
+  "bets": [
+    {
+      "sport": "Esports",
+      "league": "VALORANT",
+      "game": "YFP Gaming vs Elevate",
+      "home_team": "YFP Gaming",
+      "away_team": "Elevate",
+      "game_date": "2026-12-17",
+      "game_time": "2026-12-17T18:00:00+00:00",
+      "bet_type": "Match Winner",
+      "pick": "Elevate YES",
+      "confidence": 0.462,
+      "edge": 0.212,
+      "tier": "Elite",
+      "odds": 300.0,
+      "model": "history-elo-v3-decay-365",
+      "generated_at": "2026-12-15T10:16:31.733627+00:00",
+      "source_match_id": "1861230",
+      "market_ticker": "KXVALORANTGAME-26DEC171300ELEYFP-ELE",
+      "quote_captured_at": "2026-12-15T00:00:41.625915+00:00",
+      "forecast_captured_at": "2026-12-15T00:00:13.542899+00:00",
+      "quote_observed_at": "2026-12-15T00:00:40.586536+00:00",
+      "market_url": "https://kalshi.com/markets/KXVALORANTGAME-26DEC171300ELEYFP-ELE",
+      "yes_ask": 0.23,
+      "fee_allowance": 0.02,
+      "effective_contract_cost": 0.25,
+      "notes": "Kalshi YES at saved ask + $0.02 fee allowance per $1 contract; odds are cost-equivalent, not a sportsbook quote. Teams use display order, not venue home/away. Recheck price before betting."
+    }
+  ]
+}

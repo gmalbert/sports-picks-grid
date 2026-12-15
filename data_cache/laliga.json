@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "LaLiga",
-    "generated_at": "2026-12-13T22:45:36.180302+00:00",
+    "generated_at": "2026-12-15T03:25:42.558581+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "notes": "No qualifying LaLiga picks for 2026-12-13",
+    "notes": "No LaLiga predictions for 2026-12-15",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "b3b507f61f6cd5b1ae332e310dfdfc0459185e5a",
+    "source_commit": "fb4a94edb787892cb2f6343e4688b2fcbca5eccd",
     "source_repo": "la-liga",
     "source_url": "https://raw.githubusercontent.com/gmalbert/la-liga/main/data_files/best_bets_today.json"
   },
