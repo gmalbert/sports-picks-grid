@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "NFL",
-    "generated_at": "2026-12-15T22:23:46.395055+00:00",
+    "generated_at": "2026-12-16T13:52:02.118724+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "notes": "No picks for 2026-12-15",
+    "notes": "No picks for 2026-12-16",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "504185512c1de0e51c0b8b97c47b66f1bf578b76",
     "source_repo": "nfl-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/nfl-predictions/main/data_files/best_bets_today.json"
   },
