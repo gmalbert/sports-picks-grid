@@ -7,7 +7,7 @@
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
-    "source_commit": "007c18925fb21a1edb4e58b9e30ade1cf8bfb733",
+    "source_commit": "",
     "total_bets": 0,
     "dashboard_lookahead_days": 7,
     "source_repo": "darts",

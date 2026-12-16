@@ -13,7 +13,7 @@
     "notes": "Current GB predictions unavailable; only current US inputs were considered",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "f541b3decd85880942b4cc791bd26d32d6069eb9",
+    "source_commit": "",
     "source_repo": "horse-racing-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/horse-racing-predictions/main/data_files/best_bets_today.json"
   },
