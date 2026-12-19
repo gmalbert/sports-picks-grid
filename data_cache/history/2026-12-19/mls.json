@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "MLS",
-    "generated_at": "2026-12-18T13:31:24.561654+00:00",
+    "generated_at": "2026-12-19T12:53:08.016423+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "status": "off_season",
@@ -9,7 +9,7 @@
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "086ad4b218a93bcac6f5479c3c3121c4d2a4e800",
+    "source_commit": "4bc8452e9f121bbde6fc4cb515189e2ac0a7f067",
     "source_repo": "mls-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/mls-predictions/main/data_files/best_bets_today.json"
   },
