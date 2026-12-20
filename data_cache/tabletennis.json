@@ -4,11 +4,11 @@
     "generated_at": "2026-12-19T10:33:40.618012+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "status": "no_picks",
+    "status": "stale",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "bd1cc0dd665594547db9a65a1ff721b9855e250d",
+    "source_commit": "",
     "source_repo": "table-tennis",
     "source_url": "https://raw.githubusercontent.com/gmalbert/table-tennis/main/data_files/best_bets_today.json"
   },

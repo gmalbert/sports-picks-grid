@@ -10,7 +10,7 @@
     "status": "no_picks",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "9a8db682c86fb6852e1ee47a991dcab5ee36130a",
+    "source_commit": "",
     "source_repo": "wnba-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/wnba-predictions/main/frontend/public/data/predictions.json"
   },
