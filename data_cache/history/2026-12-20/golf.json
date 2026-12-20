@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Golf",
-    "generated_at": "2026-12-20T02:46:34.293668+00:00",
+    "generated_at": "2026-12-20T14:59:33.833689+00:00",
     "model_version": "1.0.0",
     "tier_definition": "edge-v1",
     "season": "2026",
@@ -10,7 +10,7 @@
     "notes": "No timestamped market quotes within 36 hours; old consensus CSVs cannot be relabelled as current",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "a6c41b9dfe62a9ab57817802856f9c7ce4acc671",
     "source_repo": "golf-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/golf-predictions/main/data_files/best_bets_today.json"
   },
