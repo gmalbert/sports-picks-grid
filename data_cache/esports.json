@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2026-12-20T17:28:42.171022+00:00",
+    "generated_at": "2026-12-20T19:00:11.695887+00:00",
     "total_bets": 2,
     "status": "ok",
     "tier_definition": "edge-v1",
@@ -9,8 +9,8 @@
     "source_quote_at": "2026-12-20T12:00:41.378487+00:00",
     "excluded": {
       "no_positive_net_edge": 4,
-      "unlinked_or_ambiguous": 2163,
-      "insufficient_model_history": 8
+      "unlinked_or_ambiguous": 2167,
+      "not_upcoming_verified_fixture": 4
     },
     "notes": "One YES pick per verified fixture; edge and equivalent odds include $0.02 contract cost allowance.",
     "dashboard_lookahead_days": 7,
@@ -34,7 +34,7 @@
       "tier": "Elite",
       "odds": 400.0,
       "model": "history-elo-v3-decay-365",
-      "generated_at": "2026-12-20T17:28:42.171022+00:00",
+      "generated_at": "2026-12-20T19:00:11.695887+00:00",
       "source_match_id": "1874462",
       "market_ticker": "KXVALORANTGAME-26DEC211230PCFICEF-PCFIC",
       "quote_captured_at": "2026-12-20T12:00:41.378487+00:00",
@@ -61,7 +61,7 @@
       "tier": "Good",
       "odds": -108.33,
       "model": "history-elo-v3-decay-365",
-      "generated_at": "2026-12-20T17:28:42.171022+00:00",
+      "generated_at": "2026-12-20T19:00:11.695887+00:00",
       "source_match_id": "1874461",
       "market_ticker": "KXVALORANTGAME-26DEC210930BBLFUT-BBL",
       "quote_captured_at": "2026-12-20T12:00:41.378487+00:00",
