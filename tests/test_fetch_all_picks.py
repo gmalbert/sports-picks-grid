@@ -68,6 +68,26 @@ class FetchAllPicksTests(unittest.TestCase):
         self.assertEqual(cached["meta"]["source_commit"], "test-sha")
         self.assertTrue((self.temp_dir / "history" / "2026-07-21" / "boxing.json").exists())
 
+    def test_nba_briefing_context_is_recorded_without_research_selections(self):
+        payload = {
+            "meta": {"generated_at": NOW.isoformat(), "notes": "Unverified quotes"},
+            "bets": [],
+            "research_forecasts": [
+                {"scheduled_start": "2026-07-21T14:00:00Z", "pick": "Do not publish"},
+                {"scheduled_start": "bad", "game_time": "2026-07-22T14:00:00Z"},
+                {"game_date": "2026-07-22"},
+            ],
+        }
+        fetch_all_picks.fetch_json = lambda *_: (payload, 200, None)
+        fetch_all_picks.fetch_source_sha = lambda *_: "test-sha"
+        record = fetch_all_picks.fetch_one("nba", "nba-predictions", object(), NOW)
+        self.assertEqual(record["source_notes"], "Unverified quotes")
+        self.assertEqual(record["research_scheduled_starts"], [
+            "2026-07-21T14:00:00+00:00", "2026-07-22T14:00:00+00:00", None,
+        ])
+        self.assertNotIn("Do not publish", repr(record))
+        self.assertEqual(record["bets_count"], 0)
+
     def test_wnba_uses_web_feed_and_preserves_restrictions_in_cache(self):
         calls = []
         payload = {"generated_at": NOW.isoformat(), "games": [{
