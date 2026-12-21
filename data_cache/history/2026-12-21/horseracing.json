@@ -10,7 +10,7 @@
     "notes": "No dated GB or US predictions in the next seven days; historical files were not substituted",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "f23f329b9e4157312e981e4ee34434a83d88eae5",
     "source_repo": "horse-racing-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/horse-racing-predictions/main/data_files/best_bets_today.json"
   },

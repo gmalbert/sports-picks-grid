@@ -7,7 +7,7 @@
     "status": "off_season",
     "tier_definition": "edge-v1",
     "lookahead_days": 0,
-    "source_commit": "",
+    "source_commit": "20b627530655674c7272226b7dd0187bad5e0d56",
     "total_bets": 0,
     "notes": "MLB off-season",
     "target_date": "2026-12-21",
