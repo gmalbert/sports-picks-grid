@@ -33,31 +33,7 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}
 
       - name: Write aggregation health summary
-        run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
-
-          manifest = json.loads(Path('data_cache/status_manifest.json').read_text())
-          summary = [
-              f"Aggregation completed: {manifest.get('aggregation_completed_at')}",
-              f"Sources: {manifest.get('source_count')}",
-              "",
-              "| Sport | Status | Generated | Age (h) | Bets | Source commit | Errors |",
-              "|---|---|---|---:|---:|---|---|",
-          ]
-          for source in manifest.get('sources', {}).values():
-              errors = '; '.join(source.get('errors', [])) or ''
-              summary.append(
-                  f"| {source.get('sport')} | {source.get('status')} | "
-                  f"{source.get('generated_at', '')} | {source.get('age_hours', '')} | "
-                  f"{source.get('bets_count', 0)} | {source.get('source_commit', '')[:12]} | {errors} |"
-              )
-          rendered = '\n'.join(summary)
-          Path('/tmp/summary.md').write_text(rendered)
-          print(rendered)
-          PY
-          cat /tmp/summary.md >> "$GITHUB_STEP_SUMMARY"
+        run: python scripts/render_briefing_status.py | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Grade archived results when settlements are available
         run: python scripts/grade_results.py

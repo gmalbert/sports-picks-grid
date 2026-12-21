@@ -23,6 +23,7 @@ if str(ROOT) not in sys.path:
 from utils.data_quality import (
     STATUS_EXPORT_MISSING,
     STATUS_FETCH_FAILED,
+    parse_timestamp,
     validate_export,
 )
 
@@ -66,6 +67,26 @@ def fetch_source_sha(session: requests.Session, repo: str) -> str:
         return ""
 
 
+def briefing_details(data: object) -> dict[str, Any]:
+    """Keep source context and start times, not research selections, in the manifest."""
+    if not isinstance(data, dict) or not isinstance(data.get("meta"), dict):
+        return {}
+    notes = data["meta"].get("notes")
+    details: dict[str, Any] = {}
+    if isinstance(notes, str) and notes.strip():
+        details["source_notes"] = " ".join(notes.split())[:400]
+    forecasts = data.get("research_forecasts")
+    if isinstance(forecasts, list) and forecasts:
+        starts = []
+        for row in forecasts:
+            start = None
+            if isinstance(row, dict):
+                start = parse_timestamp(row.get("scheduled_start")) or parse_timestamp(row.get("game_time"))
+            starts.append(start.isoformat() if start else None)
+        details["research_scheduled_starts"] = starts
+    return details
+
+
 def fetch_one(key: str, repo: str, session: requests.Session, now: datetime) -> dict[str, Any]:
     sport = DISPLAY_NAMES[key]
     data, http_status, error = fetch_json(session, source_url(repo))
@@ -91,6 +112,7 @@ def fetch_one(key: str, repo: str, session: requests.Session, now: datetime) -> 
         atomic_write(CACHE_DIR / "history" / archive_date / f"{key}.json", payload)
 
     return {
+        **(briefing_details(data) if not record["errors"] else {}),
         "sport": sport, "repo": repo, "status": record["status"],
         "errors": record["errors"], "generated_at": record.get("generated_at", ""),
         "source_commit": source_commit,
