@@ -10,7 +10,7 @@
     "notes": "No timestamped market quotes within 36 hours; old consensus CSVs cannot be relabelled as current",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "403d3ced997d12f5ddf671ab03dd946447920343",
     "source_repo": "golf-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/golf-predictions/main/data_files/best_bets_today.json"
   },

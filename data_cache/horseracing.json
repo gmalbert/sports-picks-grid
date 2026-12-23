@@ -12,7 +12,7 @@
     "notes": "No usable source market prices; model fair odds are excluded; Current GB predictions unavailable; only current US inputs were considered",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "e1129b2b12f7b36c345dce8f7d2ca842c85cb724",
     "source_repo": "horse-racing-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/horse-racing-predictions/main/data_files/best_bets_today.json"
   },
