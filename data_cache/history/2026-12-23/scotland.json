@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "sport": "Scotland",
+    "generated_at": "2026-12-22T15:09:10.999736+00:00",
+    "model_version": "core-1.4.3",
+    "season": "2026",
+    "notes": "No qualifying Scottish Premiership picks",
+    "tier_definition": "edge-v1",
+    "status": "no_picks",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "10904e0010121cf5fdf1173263e71b2ea25ce037",
+    "source_repo": "scotland-premiership",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/scotland-premiership/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}
