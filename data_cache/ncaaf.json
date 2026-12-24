@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "NCAAF",
-    "generated_at": "2026-12-23T20:26:12.985569+00:00",
+    "generated_at": "2026-12-24T18:07:22.009806+00:00",
     "model_version": "2.3.0",
     "tier_definition": "edge-v1",
     "edge_definition": "pick probability minus displayed price break-even probability",
@@ -54,7 +54,7 @@
     "status": "release_hold",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "422ec6b03f3a7888ac5b35ce637743b71cf46e08",
+    "source_commit": "c973d695ae7c9e160cbce54d6e9a4809e5d43196",
     "source_repo": "college-football-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/college-football-predictions/main/data_files/best_bets_today.json"
   },
