@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "Ligue1",
-    "generated_at": "2026-12-24T14:41:28.192615+00:00",
+    "generated_at": "2026-12-25T14:34:12.420237+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "notes": "No Ligue1 predictions for 2026-12-24",
+    "notes": "No Ligue1 predictions for 2026-12-25",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "b6ad05d3624fdbad3c233dbb7e20d5be6fde0f85",
+    "source_commit": "1a390f4f988327303f0e47822b32237f87336854",
     "source_repo": "ligue-1",
     "source_url": "https://raw.githubusercontent.com/gmalbert/ligue-1/main/data_files/best_bets_today.json"
   },

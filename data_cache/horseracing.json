@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "HorseRacing",
-    "generated_at": "2026-12-24T16:03:44.313632+00:00",
+    "generated_at": "2026-12-25T16:12:00.843937+00:00",
     "model_version": "1.0.0",
     "tier_definition": "edge-v1",
     "season": "2026",
@@ -10,7 +10,7 @@
     "notes": "No dated GB or US predictions in the next seven days; historical files were not substituted",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "194662141294d7b00ba1763eac75775a4c6a626c",
+    "source_commit": "430353406a267738a3cd211f86bb1204fc26075f",
     "source_repo": "horse-racing-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/horse-racing-predictions/main/data_files/best_bets_today.json"
   },
