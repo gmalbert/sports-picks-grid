@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2026-12-25T18:56:14.998946+00:00",
+    "generated_at": "2026-12-25T20:23:20.289460+00:00",
     "total_bets": 2,
     "status": "ok",
     "tier_definition": "edge-v1",
@@ -34,7 +34,7 @@
       "tier": "Elite",
       "odds": 244.83,
       "model": "history-elo-v3-decay-365",
-      "generated_at": "2026-12-25T18:56:14.998946+00:00",
+      "generated_at": "2026-12-25T20:23:20.289460+00:00",
       "source_match_id": "1874464",
       "market_ticker": "KXVALORANTGAME-26DEC270630EFFUT-EF",
       "quote_captured_at": "2026-12-25T12:00:41.044694+00:00",
@@ -61,7 +61,7 @@
       "tier": "Elite",
       "odds": 143.9,
       "model": "history-elo-v3-decay-365",
-      "generated_at": "2026-12-25T18:56:14.998946+00:00",
+      "generated_at": "2026-12-25T20:23:20.289460+00:00",
       "source_match_id": "1877220",
       "market_ticker": "KXVALORANTGAME-26DEC261100TTPCFIC-TT",
       "quote_captured_at": "2026-12-25T12:00:41.044694+00:00",
