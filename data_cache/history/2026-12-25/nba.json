@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "sport": "NBA",
+    "generated_at": "2026-12-24T16:59:13.908237+00:00",
+    "model_version": "1.0.0",
+    "season": "2026-27",
+    "slate_date": "2026-12-24",
+    "quote_feed_status": "not_requested",
+    "status": "no_picks",
+    "tier_definition": "edge-v1",
+    "research_forecast_count": 0,
+    "withheld_event_count": 0,
+    "notes": "No NBA games in prediction artifact for 2026-12-24",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "47c54a2ea2540319f2d6aaeaea2f0750fe6ad5d7",
+    "source_repo": "nba-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}

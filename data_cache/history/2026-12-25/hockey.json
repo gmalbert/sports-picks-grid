@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "sport": "NHL",
+    "generated_at": "2026-12-24T14:42:22.095038+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "no_picks",
+    "total_bets": 0,
+    "upcoming_games": 0,
+    "priced_games": 0,
+    "modeled_games": 0,
+    "notes": "No remaining scheduled NHL games today",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "50552a532c5381f9842a3e40e010f45fc82d000a",
+    "source_repo": "hockey-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/hockey-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}
