@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2026-12-26T17:48:26.631283+00:00",
+    "generated_at": "2026-12-26T19:15:12.997343+00:00",
     "total_bets": 1,
     "status": "ok",
     "tier_definition": "edge-v1",
@@ -9,8 +9,7 @@
     "source_quote_at": "2026-12-26T12:00:41.312695+00:00",
     "excluded": {
       "no_positive_net_edge": 1,
-      "unlinked_or_ambiguous": 3210,
-      "not_upcoming_verified_fixture": 2,
+      "unlinked_or_ambiguous": 3212,
       "insufficient_model_history": 2
     },
     "notes": "One YES pick per verified fixture; edge and equivalent odds include $0.02 contract cost allowance.",
@@ -35,7 +34,7 @@
       "tier": "Elite",
       "odds": 222.58,
       "model": "history-elo-v3-decay-365",
-      "generated_at": "2026-12-26T17:48:26.631283+00:00",
+      "generated_at": "2026-12-26T19:15:12.997343+00:00",
       "source_match_id": "1874464",
       "market_ticker": "KXVALORANTGAME-26DEC270630EFFUT-EF",
       "quote_captured_at": "2026-12-26T12:00:41.312695+00:00",
