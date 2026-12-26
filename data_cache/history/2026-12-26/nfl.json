@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "sport": "NFL",
+    "generated_at": "2026-12-25T09:41:36.291428+00:00",
+    "model_version": null,
+    "season": "2026",
+    "game_date": "2026-12-25",
+    "status": "pipeline_failed",
+    "empty_reason": "no_current_recommendation_input",
+    "notes": "Scheduled NFL games exist on 2026-12-25, but the legacy journal has no current-season rows for that date. No validated, timestamped production input is wired to this export.",
+    "audit": {
+      "scheduled_games": 3,
+      "same_day_research_rows": 0,
+      "latest_research_game_date": "2026-01-04"
+    },
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "af5ad2a427934b4a4ec5a58a1638539f5da22ebf",
+    "source_repo": "nfl-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/nfl-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}
