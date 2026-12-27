@@ -2,18 +2,18 @@
   "meta": {
     "sport": "NCAAB",
     "model_version": "1.0.0",
-    "generated_at": "2026-12-26T14:54:25.714684+00:00",
+    "generated_at": "2026-12-27T15:22:02.284729+00:00",
     "season": "2027",
     "status": "release_hold",
-    "notes": "28 upcoming model forecasts; no validated market edge. Research only.",
+    "notes": "45 upcoming model forecasts; no validated market edge. Research only.",
     "lookahead_days": 7,
-    "research_forecast_count": 28,
+    "research_forecast_count": 45,
     "forecast_audit_counts": {
-      "outside_window": 112
+      "outside_window": 111
     },
     "tier_definition": "edge-v1",
     "dashboard_lookahead_days": 7,
-    "source_commit": "d32fce2ce8f10f8107609e35125668716cfdf492",
+    "source_commit": "9fe08e122d31a284e3040e150e9bf5c7dbac2168",
     "source_repo": "march-madness",
     "source_url": "https://raw.githubusercontent.com/gmalbert/march-madness/main/data_files/best_bets_today.json"
   },
