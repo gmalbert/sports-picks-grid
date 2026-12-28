@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Turkey",
-    "generated_at": "2026-12-27T14:41:37.098642+00:00",
+    "generated_at": "2026-12-28T17:57:52.208554+00:00",
     "model_version": "core-1.4.3",
     "season": "2026",
     "notes": "No qualifying Süper Lig picks",
@@ -9,7 +9,7 @@
     "status": "no_picks",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "403c7f79f45bd5b226533e20183fb84d0a3b699a",
+    "source_commit": "36613adf07f30fc075db7e4ffc7b2c0f4133dee0",
     "source_repo": "turkey-soccer",
     "source_url": "https://raw.githubusercontent.com/gmalbert/turkey-soccer/main/data_files/best_bets_today.json"
   },

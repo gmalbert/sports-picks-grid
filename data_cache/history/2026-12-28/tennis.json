@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "Tennis",
-    "generated_at": "2026-12-27T11:32:38.855250+00:00",
+    "generated_at": "2026-12-28T13:47:42.493738+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "notes": "No qualifying Tennis picks for 2026-12-27",
-    "status": "stale",
+    "notes": "No qualifying Tennis picks for 2026-12-28",
+    "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "7a1b30ccef3a44db5f75c7e42e9c4b4da22a2910",
+    "source_commit": "f1cf45197613b9279a3d6fc98427e9c6f4081a1b",
     "source_repo": "tennis-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/tennis-predictions/main/data_files/best_bets_today.json"
   },
