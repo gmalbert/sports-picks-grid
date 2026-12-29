@@ -1,16 +1,15 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2026-12-29T00:03:00.440902+00:00",
+    "generated_at": "2026-12-29T07:36:04.177352+00:00",
     "total_bets": 2,
     "status": "ok",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "source_quote_at": "2026-12-29T00:00:42.075155+00:00",
     "excluded": {
-      "unlinked_or_ambiguous": 2192,
-      "no_positive_net_edge": 2,
-      "insufficient_model_history": 4
+      "unlinked_or_ambiguous": 2196,
+      "no_positive_net_edge": 2
     },
     "notes": "One YES pick per verified fixture; edge and equivalent odds include $0.02 contract cost allowance.",
     "dashboard_lookahead_days": 7,
@@ -34,7 +33,7 @@
       "tier": "Elite",
       "odds": 733.33,
       "model": "history-elo-v2",
-      "generated_at": "2026-12-29T00:03:00.440902+00:00",
+      "generated_at": "2026-12-29T07:36:04.177352+00:00",
       "source_match_id": "1896217",
       "market_ticker": "KXDOTA2GAME-26DEC290400TROLEG-TRO",
       "quote_captured_at": "2026-12-29T00:00:42.075155+00:00",
@@ -61,7 +60,7 @@
       "tier": "Strong",
       "odds": -212.5,
       "model": "history-elo-v2",
-      "generated_at": "2026-12-29T00:03:00.440902+00:00",
+      "generated_at": "2026-12-29T07:36:04.177352+00:00",
       "source_match_id": "1872383",
       "market_ticker": "KXDOTA2GAME-26DEC290700Z10LEG-Z10",
       "quote_captured_at": "2026-12-29T00:00:42.075155+00:00",
