@@ -13,7 +13,7 @@
     },
     "tier_definition": "edge-v1",
     "dashboard_lookahead_days": 7,
-    "source_commit": "d90fa6d757b3c5b8e3683a9899f38a9ad6bc1a3d",
+    "source_commit": "",
     "source_repo": "march-madness",
     "source_url": "https://raw.githubusercontent.com/gmalbert/march-madness/main/data_files/best_bets_today.json"
   },

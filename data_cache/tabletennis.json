@@ -12,7 +12,7 @@
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "f3913254635e915cb40205125395c4643dace9bf",
+    "source_commit": "",
     "source_repo": "table-tennis",
     "source_url": "https://raw.githubusercontent.com/gmalbert/table-tennis/main/data_files/best_bets_today.json"
   },

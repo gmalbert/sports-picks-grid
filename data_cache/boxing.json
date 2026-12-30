@@ -15,7 +15,7 @@
     },
     "tier_definition": "edge-v1",
     "dashboard_lookahead_days": 7,
-    "source_commit": "4d5897f3e5861da9e0938ecb98fd2ca5a321940c",
+    "source_commit": "",
     "source_repo": "boxing",
     "source_url": "https://raw.githubusercontent.com/gmalbert/boxing/main/data_files/best_bets_today.json"
   },

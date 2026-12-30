@@ -13,7 +13,7 @@
     "notes": "No qualifying priced NBA picks for 2026-12-29; 9 unpriced or unverified forecasts retained as research-only",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "6562e85d3e58c8136b4698f146e051a62d935038",
+    "source_commit": "",
     "source_repo": "nba-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
   },
