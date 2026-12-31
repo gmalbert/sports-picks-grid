@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2026-12-31T20:07:36.543071+00:00",
+    "generated_at": "2026-12-31T21:10:42.725268+00:00",
     "total_bets": 1,
     "status": "ok",
     "tier_definition": "edge-v1",
@@ -34,7 +34,7 @@
       "tier": "Good",
       "odds": 222.58,
       "model": "history-elo-v2",
-      "generated_at": "2026-12-31T20:07:36.543071+00:00",
+      "generated_at": "2026-12-31T21:10:42.725268+00:00",
       "source_match_id": "1903522",
       "market_ticker": "KXDOTA2GAME-27JAN030400TROSPIRITAC-TRO",
       "quote_captured_at": "2026-12-31T12:00:43.654863+00:00",
