@@ -1,14 +1,14 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2026-12-30T21:01:28.502463+00:00",
+    "generated_at": "2026-12-31T07:08:32.768409+00:00",
     "total_bets": 0,
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
-    "source_quote_at": "2026-12-30T12:00:43.609939+00:00",
+    "source_quote_at": "2026-12-31T00:00:43.381392+00:00",
     "excluded": {
-      "unlinked_or_ambiguous": 2038
+      "unlinked_or_ambiguous": 2090
     },
     "notes": "Saved scheduled quotes only; verified history, medium/high model confidence, maximum quote age 13h, minimum edge 1% after $0.02 contract cost allowance. No qualifying picks today.",
     "dashboard_lookahead_days": 7,

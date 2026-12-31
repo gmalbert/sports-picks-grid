@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "sport": "TableTennis",
+    "generated_at": "2026-12-30T12:35:30.245775+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "release_hold",
+    "notes": "61 table tennis forecasts with archived prices; research only",
+    "fixture_count": 558,
+    "model_eligible_count": 61,
+    "research_forecast_count": 61,
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "df87cc9006394f3b253400abfe2020c3daf4602c",
+    "source_repo": "table-tennis",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/table-tennis/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}

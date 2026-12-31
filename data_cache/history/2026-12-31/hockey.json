@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "sport": "NHL",
+    "generated_at": "2026-12-30T14:55:47.578200+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "ok",
+    "total_bets": 2,
+    "upcoming_games": 5,
+    "priced_games": 5,
+    "modeled_games": 5,
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "00bb11c3d49e67a17b1d707258c89f1ef128b489",
+    "source_repo": "hockey-predictions",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/hockey-predictions/main/data_files/best_bets_today.json"
+  },
+  "bets": [
+    {
+      "event_id": "401893030",
+      "game_date": "2026-12-30",
+      "game_time": "2026-12-30T21:00:00+00:00",
+      "game": "WSH @ NYI",
+      "home_team": "NYI",
+      "away_team": "WSH",
+      "bet_type": "Moneyline",
+      "pick": "NYI",
+      "confidence": 0.5879,
+      "edge": 0.133355,
+      "odds": 120,
+      "bookmaker": "Draft Kings",
+      "quote_captured_at": "2026-12-30T14:55:47.116386+00:00",
+      "notes": "Legacy (NHL standings); ESPN pre-match observation",
+      "tier": "Elite",
+      "line": null
+    },
+    {
+      "event_id": "401893032",
+      "game_date": "2026-12-30",
+      "game_time": "2026-12-31T00:30:00+00:00",
+      "game": "EDM @ BOS",
+      "home_team": "BOS",
+      "away_team": "EDM",
+      "bet_type": "Moneyline",
+      "pick": "BOS",
+      "confidence": 0.5652,
+      "edge": 0.09791,
+      "odds": 114,
+      "bookmaker": "Draft Kings",
+      "quote_captured_at": "2026-12-30T14:55:47.116386+00:00",
+      "notes": "Legacy (NHL standings); ESPN pre-match observation",
+      "tier": "Elite",
+      "line": null
+    }
+  ]
+}
