@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "Esports",
-    "generated_at": "2027-01-01T20:20:03.053578+00:00",
+    "generated_at": "2027-01-01T21:33:40.481496+00:00",
     "total_bets": 2,
     "status": "ok",
     "tier_definition": "edge-v1",
@@ -34,7 +34,7 @@
       "tier": "Elite",
       "odds": 112.77,
       "model": "history-elo-v2",
-      "generated_at": "2027-01-01T20:20:03.053578+00:00",
+      "generated_at": "2027-01-01T21:33:40.481496+00:00",
       "source_match_id": "1903524",
       "market_ticker": "KXDOTA2GAME-27JAN031000ECPP-ECP",
       "quote_captured_at": "2027-01-01T12:00:42.551383+00:00",
@@ -61,7 +61,7 @@
       "tier": "Good",
       "odds": 212.5,
       "model": "history-elo-v2",
-      "generated_at": "2027-01-01T20:20:03.053578+00:00",
+      "generated_at": "2027-01-01T21:33:40.481496+00:00",
       "source_match_id": "1903522",
       "market_ticker": "KXDOTA2GAME-27JAN030400TROSPIRITAC-TRO",
       "quote_captured_at": "2027-01-01T12:00:42.551383+00:00",
