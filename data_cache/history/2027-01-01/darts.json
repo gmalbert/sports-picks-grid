@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "sport": "Darts",
+    "generated_at": "2026-12-31T15:07:45.129746+00:00",
+    "model_version": "1.0.0",
+    "season": "2026",
+    "status": "no_picks",
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "source_commit": "ea341fd832a8a69c6365be87f73b55b8b7f6d4ff",
+    "total_bets": 0,
+    "note": "Upcoming fixtures exist, but no fresh two-sided pre-match prices were cached.",
+    "upcoming_match_count": 5,
+    "priced_match_count": 0,
+    "dashboard_lookahead_days": 7,
+    "source_repo": "darts",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/darts/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}
