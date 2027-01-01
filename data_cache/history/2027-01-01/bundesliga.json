@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "Bundesliga",
-    "generated_at": "2026-12-31T15:08:24.333508+00:00",
+    "generated_at": "2027-01-01T15:40:49.222347+00:00",
     "model_version": "1.0.0",
-    "season": "2026",
-    "notes": "No Bundesliga predictions for 2026-12-31",
+    "season": "2027",
+    "notes": "No Bundesliga predictions for 2027-01-01",
     "status": "no_picks",
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "f6be114ee839ff71500e97def6cfcf1e784fac58",
+    "source_commit": "a7d682685272b5f8ec3ab40217da73b2c71d34e9",
     "source_repo": "bundesliga",
     "source_url": "https://raw.githubusercontent.com/gmalbert/bundesliga/main/data_files/best_bets_today.json"
   },
