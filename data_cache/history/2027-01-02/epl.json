@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "sport": "EPL",
+    "generated_at": "2027-01-01T15:47:47.331464+00:00",
+    "model_version": "1.0.0",
+    "season": "2027",
+    "status": "pipeline_pending",
+    "odds_status": "not_configured",
+    "notes": "EPL forecasts are unpriced: no enabled The Odds API key.",
+    "forecast_count": 1,
+    "priced_fixture_count": 0,
+    "unpriced_fixture_count": 1,
+    "total_bets": 0,
+    "tier_definition": "edge-v1",
+    "lookahead_days": 0,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "",
+    "source_repo": "premier-league",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/premier-league/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}

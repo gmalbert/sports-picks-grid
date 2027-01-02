@@ -9,7 +9,7 @@
     "tier_definition": "edge-v1",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "9e6de49e972a6ca388ae6c25d26ef8db1e0b70fc",
+    "source_commit": "",
     "source_repo": "mls-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/mls-predictions/main/data_files/best_bets_today.json"
   },

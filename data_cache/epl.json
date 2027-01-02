@@ -14,7 +14,7 @@
     "tier_definition": "edge-v1",
     "lookahead_days": 0,
     "dashboard_lookahead_days": 7,
-    "source_commit": "2140a90ae13ea21c9cab9cc08a3300e5bfd3d59a",
+    "source_commit": "",
     "source_repo": "premier-league",
     "source_url": "https://raw.githubusercontent.com/gmalbert/premier-league/main/data_files/best_bets_today.json"
   },

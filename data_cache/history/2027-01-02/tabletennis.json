@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "sport": "TableTennis",
+    "generated_at": "2027-01-01T13:28:02.569062+00:00",
+    "model_version": "1.0.0",
+    "season": "2027",
+    "status": "release_hold",
+    "notes": "69 table tennis forecasts with archived prices; research only",
+    "fixture_count": 589,
+    "model_eligible_count": 69,
+    "research_forecast_count": 69,
+    "tier_definition": "edge-v1",
+    "lookahead_days": 7,
+    "dashboard_lookahead_days": 7,
+    "source_commit": "",
+    "source_repo": "table-tennis",
+    "source_url": "https://raw.githubusercontent.com/gmalbert/table-tennis/main/data_files/best_bets_today.json"
+  },
+  "bets": []
+}

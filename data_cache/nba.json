@@ -13,7 +13,7 @@
     "notes": "No qualifying priced NBA picks for 2027-01-01",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "7ff74feb7bebd0965dd2009ed37569edfdee7375",
+    "source_commit": "",
     "source_repo": "nba-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/nba-predictions/main/data_files/best_bets_today.json"
   },
