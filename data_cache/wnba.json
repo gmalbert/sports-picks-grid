@@ -1,16 +1,16 @@
 {
   "meta": {
     "sport": "WNBA",
-    "generated_at": "2027-01-01T16:26:37Z",
+    "generated_at": "2027-01-02T15:09:22Z",
     "tier_definition": "edge-v1",
     "source_format": "wnba-web-v1",
-    "source_generated_at": "2027-01-01T16:26:37Z",
+    "source_generated_at": "2027-01-02T15:09:22Z",
     "withheld_games": 0,
     "notes": "WNBA web predictions; paper-only, no-bet, unreleased, and unpriced rows are withheld",
     "status": "no_picks",
     "lookahead_days": 7,
     "dashboard_lookahead_days": 7,
-    "source_commit": "",
+    "source_commit": "f2b0f81a1c36f7cbf80c15386477c8a7bbf98c36",
     "source_repo": "wnba-predictions",
     "source_url": "https://raw.githubusercontent.com/gmalbert/wnba-predictions/main/frontend/public/data/predictions.json"
   },
